@@ -45,9 +45,9 @@ export function Profile() {
                   everyday emotions in stills.
                 </p>
                 <p>
-                  My love for photography began in secondary school (Maris Stella), where I was part of the Student Council's Corporate Communications committee.
-                  <br/>
-                  Upon entering Junior College (St. Andrew's), I joined the Student Council's Media and Publicity Committee, where my passion for photography took a leap and flourished.
+                  My love for photography began in secondary school (Maris Stella), where I was part of the Student Council&apos;s Corporate Communications committee.
+                  <br/><br/>
+                  Upon entering Junior College (St. Andrew&apos;s), I joined the Student Council&apos;s Media and Publicity Committee, where my passion for photography took a leap and flourished.
                   <br/><br/>
                   More recently, I was under the Digital and Intelligence Service (DIS) Information Centre, and engaged in Media Ops for NDP25.
                   Now, I do freelance photography, and as a hobby in my free time!

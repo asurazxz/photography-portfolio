@@ -1,6 +1,6 @@
 # Project context
 
-Last reviewed: 2026-11-10
+Last reviewed: 2026-11-30
 
 ## Product
 
@@ -50,6 +50,8 @@ opens in a lightbox. The footer repeats the contact links.
 ## Technical architecture
 
 - Next.js 16 App Router, React 19, TypeScript, Tailwind CSS 4, pnpm.
+- Public GitHub repository. `main` is the stable default branch; `dev` is the
+  active working branch. Not yet deployed.
 - No backend, API, CMS, database, authentication, analytics, or form service.
 - `src/app/page.tsx`: homepage composition.
 - `src/app/works/page.tsx`: compatibility route for the integrated index.

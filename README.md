@@ -190,6 +190,9 @@ agent session does not need access to previous chat history.
 - [`docs/agent/WORKFLOW.md`](docs/agent/WORKFLOW.md) explains setup, branching,
   synchronization, and closeout.
 
+Day-to-day work happens on the `dev` branch; `main` holds the stable version
+and receives merges from `dev`.
+
 Commit and push updated context before changing devices. Hidden agent memory and
 local chat history do not synchronize automatically; the tracked files above
 are the authoritative shared memory.

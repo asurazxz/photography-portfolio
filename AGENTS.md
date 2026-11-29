@@ -61,6 +61,8 @@ available on another device. The tracked files above are the source of truth.
 - Verify desktop and 390 px mobile layouts after material UI changes.
 - Never delete or replace photographs, captions, or user edits unless the user
   explicitly places them in scope.
-- Use a separate Git branch per device or task when work may overlap. Pull or
-  fetch before starting, and resolve the handoff from the newest merged state.
+- Work on `dev`; `main` is the stable public branch and receives merges from
+  `dev`. When work may overlap across devices, use a short-lived task branch
+  from `dev`. Pull or fetch before starting, and resolve the handoff from the
+  newest merged state.
 

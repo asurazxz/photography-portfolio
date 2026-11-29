@@ -3,12 +3,25 @@
 This file records decisions that future sessions must preserve. Add new entries
 at the top. Do not rewrite older entries; supersede them with a newer decision.
 
+## 2026-11-30 - Two branches: main and dev
+
+Decided by the user.
+
+- `main` is the stable, public default branch. `dev` is the active working
+  branch. Merge `dev` into `main` when work is ready to publish.
+- `design-1` (identical to `main`) was deleted. `design-2` was renamed to
+  `dev`, locally and on GitHub. Older session records that say `design-2`
+  refer to this branch.
+- Short-lived task branches may branch from `dev` when two devices could work
+  at the same time; merge them back into `dev`.
+
 ## 2026-11-13 - DM aperture favicon
 
 Accepted by the user, who selected the generated DM aperture design for the site.
 The agent installed a 256px PNG as `src/app/icon.png` and removed the superseded
 camera-outline SVG and duplicate concept file. Recheck small-size legibility if
 this identity is revised.
+
 ## 2026-11-13 - Lifted backgrounds and a softer blue
 
 Proposed by the agent; the user tried it and decided to keep it. Status:

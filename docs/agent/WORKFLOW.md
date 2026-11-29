@@ -39,15 +39,26 @@ git status --short
 git log -5 --oneline --decorate
 ```
 
-If the working tree is clean, update the current branch using the team's normal
-Git policy. Create a task branch when another device may work concurrently:
+Branches:
+
+- `main`: stable, public default branch. Changes arrive by merging `dev`.
+- `dev`: active working branch. Start here.
+
+If the working tree is clean, switch to `dev` and pull:
 
 ```bash
-git switch -c codex/<short-topic>
+git switch dev
+git pull
 ```
 
-Use distinct branch names per device or task. Do not edit the same branch from
-two devices at the same time.
+When another device may work at the same time, create a short-lived task branch
+from `dev` and merge it back when done:
+
+```bash
+git switch -c task/<short-topic> dev
+```
+
+Do not edit the same branch from two devices at the same time.
 
 Then read, in order:
 

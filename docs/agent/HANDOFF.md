@@ -1,17 +1,28 @@
 # Current handoff
 
-Updated: 2026-11-13  
-Branch observed: `design-2`  
-Base commit observed: `ca210d6`
+Updated: 2026-11-30
+Branch: `dev` (tracks `origin/dev`)
 
 ## Current state
 
-- The user-selected DM aperture design is installed as `src/app/icon.png` (256 × 256). The superseded SVG and duplicate concept image were removed. See `sessions/2026-11-13-favicon-implementation.md`.
-- Palette, section spacing, Inquiry fit, and sticky filter-bar seam changes remain uncommitted. See `sessions/2026-11-13-palette-trial.md` and `sessions/2026-11-13-section-top-spacing.md`.
-- The site remains a single-page portfolio with a lightbox and Complete Index. Images are placeholders. Earlier review findings are recorded in `sessions/2026-11-13-design-review.md`.
+- Branches are `main` (stable; still the "scaffold done" commit) and `dev`
+  (active work). `design-1` was deleted and `design-2` was renamed to `dev`.
+  See DECISIONS.md, "Two branches: main and dev".
+- `dev` holds all design work to date: lightbox, motion system, type scale,
+  hero fit, lifted palette, Inquiry fit, section spacing, and the DM aperture
+  favicon (`src/app/icon.png`).
+- The site is a single-page portfolio. All photographs are placeholders.
+- The repository is public on GitHub. Nothing is deployed yet.
 
-## Verification and next actions
+## Verification
 
-- `pnpm.cmd typecheck` passed. `pnpm.cmd lint` failed on three existing unescaped apostrophes in `profile.tsx`. `pnpm.cmd build` could not fetch Inter and Lora from Google Fonts.
-- Check the installed icon in a browser tab at small sizes and rerun the build with font access. Replace placeholders when final photographs arrive.
-- Review and commit the uncommitted work, then push if cross-device persistence is desired. No push was performed.
+- 2026-11-30: `pnpm lint`, `pnpm typecheck`, and `pnpm build` all pass. The
+  build reached Google Fonts this time.
+
+## Next actions
+
+- Check the favicon in a real browser tab at small sizes.
+- Replace placeholders when final photographs arrive.
+- Merge `dev` into `main` when ready, so the public default branch shows the
+  real site; then decide on Vercel deployment.
+- Open question: the three accent colours still have no fixed roles.
